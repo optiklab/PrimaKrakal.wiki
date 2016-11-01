@@ -1,11 +1,11 @@
 Simple C++ application with implementation of Prima-Kraskal algorithms
 
-![1](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/PrimaKraskal.jpg)
+![1](https://optiklab.github.io/blog/img/PrimaKraskal.jpg)
 
-![2](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/PrimaKraskal1.jpg)
+![2](https://optiklab.github.io/blog/img/PrimaKraskal1.jpg)
 
-![3](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/PrimaKraskal2.jpg)
+![3](https://optiklab.github.io/blog/img/PrimaKraskal2.jpg)
 
-![4](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/PrimaKraskal3.jpg)
+![4](https://optiklab.github.io/blog/img/PrimaKraskal3.jpg)
 
-![5](https://googledrive.com/host/0B4Q3U97fHTqINzFfajF6U21tQTQ/img/PrimaKraskal4.jpg)
+![5](https://optiklab.github.io/blog/img/PrimaKraskal4.jpg)
